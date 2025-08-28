@@ -1,0 +1,117 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(20, 20, 19);
+
+}
+
+.text_historia {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: antiquewhite;
+    font-weight: bold;
+}
+
+h2 {
+    color: yellowgreen;
+    font-weight: bold;
+}
+
+.box-historia {
+
+    padding: 20px;
+    width: 400px;
+    border: 2px solid antiquewhite;
+    margin-left: 10px;
+    border-color: black;
+    border-radius: 32px;
+    background-color: black;
+    box-shadow: 5px 5px 10px rgba(49, 46, 46, 0.3);
+
+
+}
+
+header {
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff34;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1px 3px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+nav {
+    margin-right: 3%;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+
+}
+
+nav a:hover {
+    color: #f0eee6;
+}
+
+.logoGame {
+    display: flex;
+    align-items: center;
+}
+
+.logoGame img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+.nickgame {
+    font-size: 11px;
+    color: rgb(0, 0, 0);
+}
+
+main {
+    margin-top: 120px;
+}
+
+.mudarFontenav {
+    font-size: 17px;
+
+}
+
+.Personagem {
+    display: flex;
+    text-align: right;
+    width: 150px;
+    border-radius: 40%;
+    box-shadow: 3px 3px 8px rgba(133, 131, 12, 0.4);
+}
+
+.box-Personagens {
+    padding: 5px 10px;
+    width: 300px;
+    border: 1px solid antiquewhite;
+    margin-left: 100px;
+    border-color: black;
+    border-radius: 32px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 10px rgba(49, 46, 46, 0.3);
+
+
+}
+
+.Text-personagem {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #f0eee6;
+    margin-right: 12%;
+
+}
